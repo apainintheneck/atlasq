@@ -9,7 +9,7 @@ GEM
   remote: https://rubygems.org/
   specs:
     ast (2.4.3)
-    bigdecimal (3.2.2)
+    bigdecimal (4.1.2)
     concurrent-ruby (1.2.3)
     countries (6.0.1)
       unaccent (~> 0.3)
